@@ -70,6 +70,6 @@ Sugestões, correções e melhorias são bem-vindas! Sinta-se à vontade para ab
 
 Este projeto está sob a licença [MIT](LICENSE).
 
-## 👤 Autor
+## 👤 Autor: Artur Henrique
 
 Desenvolvido durante os estudos de Python.
